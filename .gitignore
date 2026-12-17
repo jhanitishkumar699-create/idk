@@ -1,0 +1,5 @@
+node_modules
+dist
+.bun-tmp
+server/data/responses.json
+*.log
